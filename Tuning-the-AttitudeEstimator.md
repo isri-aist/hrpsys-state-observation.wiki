@@ -10,8 +10,8 @@ ae.getProperties()  # in our OpenRTM script ae is the AttituteEstimator
 
 The AttitudeEstimator has a number of covariance parameters describing how much the estimator "trusts" a given source. Low covariance means high trust, high covariance means low trust.
 
-- ``state_init_cov``: initial state covariance increase the value to decrease the confidence in the initial guess of the estimator (default: 1e-8) 
-- ``state_cov``: current state covariance (default: 3e-14)
+- ``state_init_cov``: initial state covariance modify the value to change the confidence in the current guess of the estimator (default: 1e-8) 
+- ``state_cov``: state dynamics covariance (default: 3e-14)
 - ``gyr_cov``: covariance on gyrometer measurements (default: 1e-10)
 - ``acc_cov``: covariance on accelerometer measurements  (default: 0.003)
 - ``lin_acc_cov``: The covariance of the linear acceleration disturbance (default: 1e-13)
